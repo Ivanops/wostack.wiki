@@ -1,5 +1,6 @@
 ## List of Dynamics Elements on Web Objects and its functionality
-[Dynamic Elements](https://developer.apple.com/legacy/library/documentation/WebObjects/Reference/DynamicElements/DynamicElements.pdf)
+
+https://developer.apple.com/legacy/library/documentation/WebObjects/Reference/DynamicElements/DynamicElements.pdf
 
 
 ## Using css
