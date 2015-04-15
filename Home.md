@@ -1,6 +1,6 @@
 Welcome to the wostack wiki!
 
-[Configuration adn Installation]()
+[Configuration adn Installation](Configuration-and-Installation)
 
 ## Change to a static port on Eclipse
 Normally WebObjects will randomly choose a port to use in this upper range Change to a static port
