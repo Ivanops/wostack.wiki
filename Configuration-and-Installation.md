@@ -2,7 +2,6 @@
 [Tutorial Installation](https://wiki.wocommunity.org/display/WEB/Project+Wonder+Installation+on+Windows)
 wolips.properties may be variable according to your system a different example that worked 
 
-#Mon Apr 13 17:59:56 PDT 2015
 wo.api.root=/Developer/ADC%20Reference%20Library/documentation/WebObjects/Reference/API/
 wo.apps.root=C\:\\Apple\\Library\\WebObjects\\JavaApplications
 wo.extensions=C\:\\Apple\\Local\\Library\\WebObjects\\Extensions
