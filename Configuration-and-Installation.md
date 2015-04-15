@@ -1,5 +1,5 @@
 ## Web Objects Installation
-[Tutorial Installation](https://wiki.wocommunity.org/display/WEB/Project+Wonder+Installation+on+Windows)
+[Installation Tutorial](https://wiki.wocommunity.org/display/WEB/Project+Wonder+Installation+on+Windows)
 
 wolips.properties may be variable according to your system a different example that worked:
 
