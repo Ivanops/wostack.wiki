@@ -20,8 +20,3 @@ wolips.properties=wolips.properties
 [Installation Tutorial](http://www.toolsqa.com/selenium-webdriver/cucumber-bdd-tool-tutorial-with-selenium-in-java/)
 
 Works perfectly only requirement is that it uses JDK 7
-
-## Change to a static port on Eclipse
-Normally WebObjects will randomly choose a port to use in this upper range Change to a static port
-go to Run -> Run COnfiguration -> WOApplication- (look for you app) -> go to tab "WO" and click Add ->
-parameter = -WOPort, argument = 50000 or any port you want 
