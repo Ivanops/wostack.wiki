@@ -28,3 +28,6 @@ parameter = -WOPort, argument = 50000 or any port you want
 
 ## Load Balance Information
 https://developer.apple.com/legacy/library/documentation/LegacyTechnologies/WebObjects/WebObjects_3.1/ServingWebObjects/LoadBalancing.html
+
+## Extra Documentation for WO5
+http://www.spice-of-life.net/wodock/api/com/webobjects/appserver/WOHTTPConnection.html
